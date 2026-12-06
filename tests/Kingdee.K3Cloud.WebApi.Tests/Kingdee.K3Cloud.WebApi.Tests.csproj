@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>Kingdee.K3Cloud.WebApi.Tests</RootNamespace>
+    <!-- xUnit1031：同步版本 API 测试必须使用 GetAwaiter().GetResult() 阻塞（这正是被测行为本身） -->
+    <NoWarn>$(NoWarn);xUnit1031</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.9.0" />
+    <PackageReference Include="xunit" Version="2.7.0" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.7" />
+    <!-- 测试中直接使用 JObject/JArray 断言请求体结构 -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Kingdee.K3Cloud.WebApi\Kingdee.K3Cloud.WebApi.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net45;net461;netstandard2.0</TargetFrameworks>
+    <LangVersion>7.3</LangVersion>
+    <RootNamespace>Kingdee.K3Cloud.WebApi</RootNamespace>
+    <AssemblyName>Kingdee.K3Cloud.WebApi</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>MyK3Api</Authors>
+    <Description>金蝶云星空 WebAPI 客户端类库，同时支持 .NET Framework 与 .NET Core，同步/异步双 API。</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591;NU1701</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 提供引用程序集，使未安装 .NET Framework Targeting Pack 的机器也能编译 -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <!-- 向单元测试项目开放 internal 成员（如 BuildServiceUrl / ParseBillQueryResult / K3Services） -->
+  <ItemGroup>
+    <InternalsVisibleTo Include="Kingdee.K3Cloud.WebApi.Tests" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net45' Or '$(TargetFramework)' == 'net461'">
+    <PackageReference Include="System.Net.Http" Version="4.3.4" />
+  </ItemGroup>
+
+</Project>

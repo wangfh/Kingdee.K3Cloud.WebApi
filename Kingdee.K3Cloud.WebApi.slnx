@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kingdee.K3Cloud.WebApi/Kingdee.K3Cloud.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Kingdee.K3Cloud.WebApi.Tests/Kingdee.K3Cloud.WebApi.Tests.csproj" />
+  </Folder>
+</Solution>

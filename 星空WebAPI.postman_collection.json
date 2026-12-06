@@ -1,0 +1,1101 @@
+{
+	"info": {
+		"_postman_id": "75a8b0de-9d1f-4fc7-b60c-78d267c2baa6",
+		"name": "星空WebAPI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "登录",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "\r\n{\"parameters\":[\"5e53350aa5f7ab\",\"demo\",\"888888\",2052]}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.AuthService.ValidateUser.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.AuthService.ValidateUser.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "注销",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.AuthService.Logout.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.AuthService.Logout.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "集成秘钥文件登录",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n     \"parameters\": [\"MKuiZlgby8qu3VTiY89wT/c6YTTDQRoaRyax9Otmy4rOTNhR6eEWzqwJ6bVD7u+4vlTq5m7ITVSIpC9fc7+y8UZMhwTtQTLD+ZAIu8VtfO6RBy/S9S0eCh10+2Ty/v4tfc/t/oNyC3Mar+KLg5VzB4g127ljNQkd/Jj0QRBuahjFobOskOh+cCa6BNrzJ4rLJtRgfctzn4QAS8AO4XI8d9quoIaTemkH7T2mV1KqzBzNxtL2oxkk2f+/F/f3yN0n5YMFQK48t7YbF2wmR9eWgTbRYpTRkFq+nwSzJe+IhI0Ejg8Of4OugFznXJrplWHdddQ9RZEwZpp6J41BcYux6kqOvZcY+bVYSZx5OlJlgKj+BpjqzHRZtGGLu8EMrUoMusrgpMb5PyYIbrsvD4wrg1lwt+Gw+H/7MedT+g4EuN/292xC/74kYK8ld/ZmzW4M1JtHWKPxsKf2Vhh4JqTxJQBrHzyaQoA0b4Y0DnFuT4TC76tQd2Ohh2kYQMHtybzlJm3vhQp9SHntW5smrxP23qsW6xg30t9WbRQ8eXE5es2MLLTPwRRbzpIkTv5fDdUH7HUhvDnIea82f89Nq1xd11Qv1tesZf7wVQLbUBGx47HkT5PCY6N6NyfIKQLff9baukSVurKYptjrm1CdjJ1/H4KU6mVSW90YZrHne36QjDXAKU4o2gNpiCVfvERakI5nDrJv8s8UkX1lgyyjTaXsp54/zw7kX/0lK0A7Ud/d+IXfhMG6OmfdocrRapAQYasx3O0ASymedNCLD31zlPapzMTim9TruAAZnMYEBRklWiTvBf827FMwfCD5vyqbh/SxGPkA+PUM+rmYg0GWvz3v5CCJg9pSnOhwIZAvhCO5CWTmxt7MpaA+Xo6cBkZd7xtY\",2052]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.AuthService.LoginBySimplePassport.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.AuthService.LoginBySimplePassport.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AppSecret登录",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"5e53350aa5f7ab\",\"demo\",\"216690_0+6JWaEL1NDYSZ9Hw1SA3cXKzsX9XNqH\",\"8b2677b7426a4ce7b3de6413d8924bbe\",2052]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.AuthService.LoginByAppSecret.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.AuthService.LoginByAppSecret.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "登录并指定当前组织",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"parameters\":[\"5e53350aa5f7ab\",\"demo\",\"888888\",2052,\"101\"]}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.AuthService.ValidateUserByOrgNumber.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.AuthService.ValidateUserByOrgNumber.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "切换组织上下文",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [{\"OrgNumber\":\"102\"}]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.SwitchOrg.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.SwitchOrg.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "保存",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"ORG_Organizations\",\"{\\\"Creator\\\": \\\"\\\",\\\"Model\\\": {\\\"FNumber\\\": \\\"10009-12\\\",\\\"FName\\\": \\\"上海分公司\\\",\\\"FOrgFormID\\\": \\\"102\\\",\\\"FIsAccountOrg\\\": true,\\\"FIsBusinessOrg\\\": false,\\\"FAcctOrgType\\\": \\\"1\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "批量保存",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": \"[\\\"ORG_Organizations\\\",\\\"{\\\\\\\"Creator\\\\\\\": \\\\\\\"\\\\\\\",\\\\\\\"Model\\\\\\\": [{\\\\\\\"FNumber\\\\\\\": \\\\\\\"10009-11\\\\\\\",\\\\\\\"FName\\\\\\\": \\\\\\\"深圳分公司\\\\\\\",\\\\\\\"FOrgFormID\\\\\\\": \\\\\\\"102\\\\\\\",\\\\\\\"FIsAccountOrg\\\\\\\": true,\\\\\\\"FIsBusinessOrg\\\\\\\": false,\\\\\\\"FAcctOrgType\\\\\\\": \\\\\\\"1\\\\\\\"},{\\\\\\\"FNumber\\\\\\\": \\\\\\\"10009-12\\\\\\\",\\\\\\\"FName\\\\\\\": \\\\\\\"上海分公司\\\\\\\",\\\\\\\"FOrgFormID\\\\\\\": \\\\\\\"102\\\\\\\",\\\\\\\"FIsAccountOrg\\\\\\\": true,\\\\\\\"FIsBusinessOrg\\\\\\\": false,\\\\\\\"FAcctOrgType\\\\\\\": \\\\\\\"1\\\\\\\"}]}\\\"]\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.BatchSave.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.BatchSave.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "单据查询",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"parameters\": [\r\n        {\"FormId\":\"PUR_PurchaseOrder\",\"TopRowCount\":0,\"Limit\":0,\"StartRow\":0,\"FilterString\":\"\",\"OrderString\":\"FID ASC\",\"FieldKeys\":\"FBillNo,FSupplierId,FMaterialId,FMaterialId.FNumber,FMaterialName,FQty\"}\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "查看",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\"parameters\": [\"PUR_PurchaseOrder\",\"{\\\"Number\\\":\\\"CGDD000178\\\",\\\"Id\\\":\\\"\\\"}\"]\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.View.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.View.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "删除",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\"parameters\": [\"PUR_PurchaseOrder\",\"{\\\"Ids\\\":\\\"10001,1002\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Delete.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Delete.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "提交",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"SAL_SaleOrder\",\"{\\\"CreateOrgId\\\":\\\"0\\\",\\\"Numbers\\\":[\\\"XSDD000086\\\"],\\\"Ids\\\":\\\"\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Submit.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Submit.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "撤销",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"SAL_SaleOrder\",\"{\\\"CreateOrgId\\\":\\\"0\\\",\\\"Numbers\\\":[\\\"XSDD000086\\\"],\\\"Ids\\\":\\\"\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud1/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.CancelAssign.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud1",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.CancelAssign.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "审核",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"SAL_SaleOrder\",\"{\\\"CreateOrgId\\\":\\\"0\\\",\\\"Numbers\\\":[\\\"XSDD000076\\\"],\\\"Ids\\\":\\\"\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Audit.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Audit.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "反审核",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"parameters\": [\"PUR_PurchaseOrder\",\"UnAudit\",\"{\\\"CreateOrgId\\\":0,\\\"Numbers\\\":['CGDD000172'],\\\"Ids\\\":\\\"\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "工作流审批",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"{\\\"FormId\\\":\\\"PUR_PurchaseOrder\\\",\\\"Ids\\\":\\\"\\\",\\\"Numbers\\\":[\\\"CGDD000186\\\"],\\\"UserId\\\":0,\\\"UserName\\\":\\\"demo\\\",\\\"ApprovalType\\\":1,\\\"ActionResultId\\\":\\\"\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.WorkflowAudit.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.WorkflowAudit.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "下推",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\"parameters\": [\"SAL_SaleOrder\",\"{\\\"Ids\\\":\\\"\\\",\\\"Numbers\\\":[\\\"XSDD000064\\\"],\\\"RuleId\\\":\\\"SaleOrder-DeliveryNotice\\\",\\\"TargetBillTypeId\\\":\\\"\\\",\\\"TargetOrgId\\\":\\\"103\\\",\\\"TargetFormId\\\":\\\"\\\",\\\"IsEnableDefaultRule\\\":\\\"false\\\",\\\"CustomParams\\\":{\\\"FDATE\\\": \\\"2019-01-25\\\"}}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Push.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Push.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "分配",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"BD_Customer\",\"{\\\"IsAutoSubmitAndAudit\\\":\\\"false\\\",\\\"PkIds\\\":\\\"207159\\\",\\\"TOrgIds\\\":\\\"1,100001\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Allocate.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Allocate.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "禁用",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\"parameters\": [\"BD_Empinfo\",\"Forbid\",\"{\\\"CreateOrgId\\\":0,\\\"Numbers\\\":['1001'],\\\"Ids\\\":\\\"\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "启用",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\"parameters\": [\"BD_Empinfo\",\"Enable\",\"{\\\"CreateOrgId\\\":0,\\\"Numbers\\\":['1001'],\\\"Ids\\\":\\\"\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "作废",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"parameters\": [\"SAL_SaleOrder\",\"Cancel\",\"{\\\"CreateOrgId\\\":0,\\\"Numbers\\\":['XSDD000068'],\\\"Ids\\\":\\\"\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "物料分组保存",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"BD_MATERIAL\",\"{\\\"FParentId\\\": 0,\\\"FNumber\\\": \\\"001005132\\\",\\\"FName\\\":\\\"分组<br>名称\\\",\\\"FDescription\\\": \\\"分&nbsp;描述\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.GroupSave.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.GroupSave.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "物料分组查询",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"parameters\": [\r\n        {\"FormId\":\"SAL_MATERIALGROUP\",\"TopRowCount\":0,\"Limit\":2000,\"StartRow\":0,\"FilterString\":\"\",\"OrderString\":\"\",\"FieldKeys\":\"FID,FParentId,FNumber,FName\"}\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "物料分组删除",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"{\\\"FormId\\\":\\\"BD_MATERIAL\\\",\\\"GroupFieldKey\\\":\\\"FMaterialGroup\\\",\\\"GroupPkIds\\\":\\\"202789\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.GroupDelete.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.GroupDelete.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "客户分组保存",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"BD_Customer\",\"{\\\"GroupPkId\\\": 0,\\\"FParentId\\\": 0,\\\"FNumber\\\": \\\"001005132\\\",\\\"FName\\\":\\\"分组lala名称\\\",\\\"FDescription\\\": \\\"描aa述\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.GroupSave.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.GroupSave.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "客户分组查询",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"parameters\": [\r\n        {\"FormId\":\"k29022fea7c6045f0b06fb66897fab5ed\",\"TopRowCount\":0,\"Limit\":2000,\"StartRow\":0,\"FilterString\":\"\",\"OrderString\":\"\",\"FieldKeys\":\"FID,FParentId,FNumber,FName\"}\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "即时库存查询",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"{\\\"fstocknumbers\\\":\\\"CK001,CK002,CK003\\\",\\\"isshowauxprop\\\":true,\\\"isshowstockloc\\\":true,\\\"pageindex\\\":1,\\\"pagerows\\\":2}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.K3.SCM.WebApi.ServicesStub.InventoryQueryService.GetInventoryData,Kingdee.K3.SCM.WebApi.ServicesStub.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.K3.SCM.WebApi.ServicesStub.InventoryQueryService.GetInventoryData,Kingdee.K3.SCM.WebApi.ServicesStub.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "预算API查询",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"{\\\"BillNo\\\":\\\"EBS20151011000001\\\",\\\"FormID\\\":\\\"ER_ExpenseRequest\\\",\\\"QueryOption\\\":{\\\"ContianSubmitBill\\\":false,\\\"ContianSaveReport\\\":false,\\\"OnlyShowEffectCtrlRule\\\":true}}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.K3.FIN.BM.App.Core.WebAPI.BudgetWebAPI.GetBudgetBalance,Kingdee.K3.FIN.BM.App.Core.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.K3.FIN.BM.App.Core.WebAPI.BudgetWebAPI.GetBudgetBalance,Kingdee.K3.FIN.BM.App.Core.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "分录状态转换（生产订单执行至开工）",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"PRD_MO\",\"ToStart\",\"{\\\"PkEntryIds\\\":[{\\\"Id\\\":\\\"100007\\\",\\\"EntryIds\\\":\\\"100012,100013\\\"}]}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExcuteOperation.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "元数据查询",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"{\\\"FormId\\\":\\\"SAL_SaleOrder\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "自定义接口调用",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [{\"OrgNo\":666,\"FBillNo\":888}]\r\n}\r\n\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/WebAPIServiceTest.CustomBusinessService.ExecuteService2,WebAPIServiceTest.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"WebAPIServiceTest.CustomBusinessService.ExecuteService2,WebAPIServiceTest.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "自定义接口",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"parameters\": [\"PUR_PurchaseOrder\",\"FBillNo,FDate,FMaterialId.FName,FQty\",\"FBillNo like '%%'\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/WebAPIServiceTest.CustomBusinessService.ExecuteService,WebAPIServiceTest.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"WebAPIServiceTest.CustomBusinessService.ExecuteService,WebAPIServiceTest.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "自定义接口执行sql",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"parameters\": [\"select * from t_PUR_POOrder\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/WebAPIServiceTest.CustomBusinessService.ExecuteDynamicObject,WebAPIServiceTest.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"WebAPIServiceTest.CustomBusinessService.ExecuteDynamicObject,WebAPIServiceTest.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "辅助资料类别保存",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \r\n  \"parameters\": [\"BOS_ASSISTANTDATA\",\"{\\\"Creator\\\": \\\"\\\",\\\"Model\\\": {\\\"FTopClassId\\\": {\\\"FName\\\": \\\"财务会计\\\"},\\\"FParentId\\\": {\\\"FNumber\\\": \\\"\\\"},\\\"FNumber\\\": \\\"005\\\",\\\"FName\\\": \\\"测试5\\\",\\\"FDescription\\\": \\\"描述5\\\"}\"]\r\n\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "单据类型新增",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \r\n  \"parameters\": [\"BOS_BillType\",\"{\\\"Creator\\\": \\\"\\\",\\\"Model\\\": {\\\"FBillFormID\\\":{\\\"FNumber\\\": \\\"PUR_PurchaseOrder\\\"},\\\"FNumber\\\": \\\"10009-12\\\",\\\"FName\\\": \\\"自定义采购订单类型\\\"}\"]\r\n\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "销售订单保存示例",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"SAL_SaleOrder\",\"{\\\"Model\\\": {\\\"FID\\\": 100223,\\\"FSaleOrgId\\\": { \\\"FNumber\\\": \\\"103\\\" },\\\"FCustId\\\": { \\\"FNumber\\\": \\\"CUST0001\\\" },\\\"FModifyDate\\\":\\\"2020-10-01\\\",\\\"FApproveDate\\\":\\\"2020-10-07\\\",\\\"FSaleOrderEntry\\\": [{\\\"FMaterialId\\\": { \\\"FNumber\\\": \\\"1.01.001\\\" },\\\"FQty\\\": 100.0,\\\"FTaxPrice\\\": 12.0},{\\\"FMaterialId\\\": { \\\"FNumber\\\": \\\"1.01.002\\\" },\\\"FQty\\\": 200.0,\\\"FTaxPrice\\\": 15.0}]}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "发送消息",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [{\"Model\":[{\"FTitle\":\"标题\",\"FContent\":\"内容\",\"FReceivers\":\"demo\",\"FType\":\"1\"}]}]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.SendMsg.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.SendMsg.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "费用项目分组保存",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"BD_Expense\",\"{\\\"FParentId\\\": 0,\\\"FNumber\\\": \\\"0010051113222\\\",\\\"FName\\\":\\\"分组名称\\\",\\\"FDescription\\\": \\\"分组描述\\\"}\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.GroupSave.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"k3cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.GroupSave.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "核算维度新增",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"parameters\": [\"BD_FLEXITEMPROPERTY\",\"{\\\"Model\\\":{ \\\"FNumber\\\":\\\"0001\\\",\\\"FValueType\\\":\\\"0\\\",\\\"FValueSource\\\": { \\\"FNumber\\\": \\\"BAS_VchEntryType\\\" },\\\"FName\\\": [{\\\"Key\\\":2052,\\\"Value\\\":\\\"维度001\\\"}]}\"]\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/K3Cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"K3Cloud",
+						"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.Save.common.kdsvc"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

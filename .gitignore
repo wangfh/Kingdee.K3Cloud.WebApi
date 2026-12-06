@@ -1,0 +1,21 @@
+# ===== 构建产物 =====
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.user
+*.suo
+
+# ===== IDE / 工具 =====
+.vs/
+.idea/
+.codeartsdoer/
+.security/
+
+# ===== 敏感信息 / 仅本地保留（严禁提交）=====
+测试地址.txt
+tests/Kingdee.K3Cloud.WebApi.Tests/K3CloudRealEnvTests.cs
+
+# ===== 操作系统 =====
+Thumbs.db
+.DS_Store
+
